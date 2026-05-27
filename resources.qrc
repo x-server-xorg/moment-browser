@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="back">src/img/left-arrow.png</file>
+        <file alias="forward">src/img/right-arrow.png</file>
+        <file alias="refresh">src/img/circle-of-two-clockwise-arrows-rotation.png</file>
+        <file alias="home">src/img/home_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file alias="bookmark">src/img/star_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+        <file alias="close">src/img/close_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png</file>
+    </qresource>
+</RCC>
